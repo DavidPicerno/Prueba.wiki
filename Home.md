@@ -1,3 +1,5 @@
+CODIGO
+
 tmp_tiempos_anual:
 LOAD
 	Distinct
